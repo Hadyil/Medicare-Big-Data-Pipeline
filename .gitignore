@@ -1,0 +1,23 @@
+# Ignore Data (DO NOT push large files to GitHub)
+raw_data/
+processed_output/
+stream_input/
+checkpoint/
+*.csv
+*.parquet
+*.html
+
+# Ignore Python Environment
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Spark/Hadoop artifacts
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Ignore IDE settings
+.vscode/
+.idea/
+.ipynb_checkpoints/
